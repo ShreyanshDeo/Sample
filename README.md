@@ -1,5 +1,5 @@
 # Sample
 
-## Hello My name is Gadha!
+## Hello My name is Shinu!
 
-### I am sabse bara gadha!
+### I am sabse bara Shinu!
